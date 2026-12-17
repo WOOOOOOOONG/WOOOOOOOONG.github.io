@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>임세웅 · Backend Engineer</title>
+<meta name="description" content="6년차 백엔드 개발자 임세웅. 유통 ERP, 부동산 플랫폼, 호텔 운영 솔루션 백엔드 개발.">
+<meta property="og:title" content="임세웅 · Backend Engineer">
+<meta property="og:description" content="6년차 백엔드 개발자. 유통 ERP, 부동산 플랫폼, 호텔 운영 솔루션 백엔드 개발.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e0f11">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0f11'/%3E%3Ctext x='50%25' y='66%25' text-anchor='middle' font-family='sans-serif' font-size='34' font-weight='800' fill='%235b8cff'%3E%EC%9E%84%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a class="nav-home" href="#top">임세웅</a>
+  <div class="nav-links">
+    <a href="#work">주요 업무</a>
+    <a href="#career">경력</a>
+    <a href="#projects">프로젝트</a>
+    <a href="#contact">연락처</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <p class="hero-tag">Backend Engineer</p>
+  <h1>6년차 백엔드 개발자<br>임세웅입니다.</h1>
+  <p class="lead">유통 ERP, 부동산 플랫폼, 호텔 운영 솔루션의 백엔드를 개발해 왔습니다. 대용량 조회 성능 개선, 무중단 전환, 외부 시스템 연동을 주로 맡습니다.</p>
+  <div class="hero-cta">
+    <a class="btn primary" href="#career">경력 보기</a>
+    <a class="btn" href="mailto:sterme92@gmail.com">메일 보내기</a>
+  </div>
+  <dl class="facts">
+    <div><dt>경력</dt><dd>2020년 ~ 현재</dd></div>
+    <div><dt>도메인</dt><dd>유통 · 부동산 · 숙박</dd></div>
+    <div><dt>주력 기술</dt><dd>Java · Spring · PHP · MySQL · AWS</dd></div>
+  </dl>
+</header>
+
+<main>
+
+<section class="section" id="work">
+  <p class="eyebrow"><span>01</span>Expertise</p>
+  <h2>주요 업무</h2>
+
+  <div class="cards">
+    <article class="card reveal">
+      <h3>성능 개선</h3>
+      <p class="desc">실행 계획과 인덱스 구조를 분석해 느린 조회와 집계를 개선합니다.</p>
+      <div class="viz">
+        <div class="meter">
+          <div class="meter-top"><span>6억 건 테이블 조회</span><span class="meter-val"><span class="from">20초</span><span class="to">0.8초</span></span></div>
+          <div class="track"><i style="--to:4%"></i></div>
+        </div>
+        <div class="meter">
+          <div class="meter-top"><span>ERP 매출 집계</span><span class="meter-val"><span class="from">115초</span><span class="to">10초</span></span></div>
+          <div class="track"><i style="--to:8.7%"></i></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <h3>무중단 전환</h3>
+      <p class="desc">PHP 레거시의 Java 전환과 런타임 업그레이드를 서비스 중단 없이 진행합니다.</p>
+      <div class="viz">
+        <div class="swap" aria-hidden="true">
+          <div class="swap-lb">LB</div>
+          <div class="swap-lanes">
+            <div class="lane old"><span class="flow"></span><b>PHP 7.4</b></div>
+            <div class="lane new"><span class="flow"></span><b>PHP 8.5</b></div>
+          </div>
+          <div class="swap-caption">
+            <span class="c1">기존 버전 운영 · 새 버전 검증</span>
+            <span class="c2">검증 완료 · 트래픽 전환</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <h3>외부 시스템 연동</h3>
+      <p class="desc">결제, 통신사, 공공데이터, 호텔 예약 채널과의 연동을 설계하고 운영합니다.</p>
+      <div class="viz">
+        <ul class="conns">
+          <li><i></i><span>PG 결제</span><em>불일치 0건</em></li>
+          <li><i></i><span>통신사 안심번호</span><em>오류 −80%</em></li>
+          <li><i></i><span>공공 건축물 데이터</span><em>800만 건</em></li>
+          <li><i></i><span>호텔 예약 연동</span><em>운영 중</em></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="career">
+  <p class="eyebrow"><span>02</span>Experience</p>
+  <h2>경력</h2>
+
+  <div class="timeline reveal" id="timeline">
+    <div class="tl-axis"><span></span><div class="axis" id="axis"></div></div>
+
+    <div class="job" data-start="2020-06" data-end="2022-08">
+      <div class="job-name">
+        <strong>후지쯔코리아 솔루션서비스</strong>
+        <span class="period">2020.06 – 2022.08 · 유통솔루션2팀</span>
+      </div>
+      <div class="job-track"><div class="job-bar"><span class="dur"></span></div></div>
+      <div class="job-desc">
+        <p>면세점 3사, 20여 개 점포의 ERP 운영 및 기능 개발. CU 말레이시아 ERP 개발 참여.</p>
+        <ul class="chips"><li>Oracle</li><li>PL/SQL</li><li>Pro*C</li><li>Java</li></ul>
+      </div>
+    </div>
+
+    <div class="job" data-start="2023-03" data-end="2026-07">
+      <div class="job-name">
+        <strong>피터팬의 좋은방구하기 <a class="ext" href="https://www.peterpanz.com/" target="_blank" rel="noopener" aria-label="피터팬의 좋은방구하기 사이트">↗</a></strong>
+        <span class="period">2023.03 – 2026.07 · 개발팀 매니저</span>
+      </div>
+      <div class="job-track"><div class="job-bar"><span class="dur"></span></div></div>
+      <div class="job-desc">
+        <p>누적 매물 800만 건 부동산 플랫폼의 매물·지도·결제·검색 백엔드 개발. PHP 레거시 구조 개선과 Java·Python 신규 서비스 구축.</p>
+        <ul class="chips"><li>PHP · Laravel</li><li>Java · Spring</li><li>Python · FastAPI</li><li>OpenSearch</li><li>MySQL</li><li>Redis</li></ul>
+      </div>
+    </div>
+
+    <div class="job current" data-start="2026-08" data-end="now">
+      <div class="job-name">
+        <strong>H2O Hospitality</strong>
+        <span class="period">2026.08 – 현재 · 백엔드 개발</span>
+      </div>
+      <div class="job-track"><div class="job-bar"><span class="dur"></span></div></div>
+      <div class="job-desc">
+        <p>호텔 예약 연동 서비스와 숙박·레저 운영 시스템 백엔드 개발.</p>
+        <ul class="chips"><li>Java · Spring</li><li>PHP</li><li>MySQL</li><li>AWS</li><li>Docker</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <p class="eyebrow"><span>03</span>Projects</p>
+  <h2>개인 프로젝트</h2>
+  <p class="sub">기획부터 개발, 운영까지 직접 맡은 프로젝트입니다.</p>
+
+  <div class="projects">
+    <a class="project reveal" href="https://smoking-map.com/" target="_blank" rel="noopener">
+      <div class="project-top"><h3>흡연맵</h3><span class="status live">운영 중</span></div>
+      <p class="desc">서울 합법 흡연구역 지도 서비스. 제보 위치의 중복과 금연구역 근접 여부를 자동 검증하고, 다수 확인 후 공개.</p>
+      <span class="project-link">smoking-map.com ↗</span>
+    </a>
+    <a class="project reveal" href="https://github.com/WOOOOOOOONG/auto-cut" target="_blank" rel="noopener">
+      <div class="project-top"><h3>auto-cut</h3><span class="status">오픈소스 · v1.2.0</span></div>
+      <p class="desc">영상의 하이라이트 구간을 음량과 장면 전환으로 찾아 자동 편집하는 도구. 결과를 DaVinci Resolve로 바로 불러옴.</p>
+      <span class="project-link">GitHub ↗</span>
+    </a>
+    <a class="project reveal" href="https://woooooooong.github.io/jamo-drop/" target="_blank" rel="noopener">
+      <div class="project-top"><h3>자모 낙하</h3><span class="status">실험작</span></div>
+      <p class="desc">떨어지는 자음·모음을 조합해 한글 단어를 만드는 웹 퍼즐 게임.</p>
+      <span class="project-link">플레이 ↗</span>
+    </a>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <p class="eyebrow"><span>04</span>Contact</p>
+  <h2>연락처</h2>
+  <p class="sub">채용이나 협업 제안은 메일로 부탁드립니다.</p>
+  <div class="mail-row">
+    <a class="mail" href="mailto:sterme92@gmail.com">sterme92@gmail.com</a>
+    <button type="button" class="copy" id="copyMail" data-mail="sterme92@gmail.com">복사</button>
+  </div>
+  <div class="links">
+    <a href="https://github.com/WOOOOOOOONG" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://velog.io/@woooooooong" target="_blank" rel="noopener">Velog</a>
+    <a href="https://readerr.tistory.com/" target="_blank" rel="noopener">Tistory</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">© 2026 임세웅</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
