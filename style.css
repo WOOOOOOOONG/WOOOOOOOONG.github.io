@@ -232,7 +232,7 @@ a{color:inherit;text-decoration:none}
 }
 
 /* ── 프로젝트 ── */
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
 .project{
   display:flex;flex-direction:column;
   padding:26px;
