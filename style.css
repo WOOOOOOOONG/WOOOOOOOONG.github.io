@@ -78,12 +78,12 @@ a{color:inherit;text-decoration:none}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 .btn.primary:hover{background:#4a7cf2;border-color:#4a7cf2}
 
-.facts{
-  margin-top:72px;padding-top:26px;border-top:1px solid var(--line);
-  display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:16px 64px;
+.metrics{
+  margin-top:72px;padding-top:28px;border-top:1px solid var(--line);
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px 40px;
 }
-.facts dt{font-family:var(--mono);font-size:12px;color:var(--dim);margin-bottom:4px}
-.facts dd{font-size:15px}
+.metrics dt{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.3;white-space:nowrap}
+.metrics dd{margin-top:6px;font-size:14px;color:var(--muted)}
 
 /* ── Sections ── */
 .section{max-width:var(--max);margin:0 auto;padding:120px var(--pad) 0}
@@ -96,15 +96,14 @@ a{color:inherit;text-decoration:none}
 .js .reveal.in{opacity:1;transform:none}
 
 /* ── 주요 업무 ── */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
 .card{
   display:flex;flex-direction:column;
   padding:28px 26px;
   background:var(--surface);
   border:1px solid var(--line);border-radius:14px;
 }
-.js .cards .card:nth-child(2){transition-delay:.1s}
-.js .cards .card:nth-child(3){transition-delay:.2s}
+.js .cards .card:nth-child(even){transition-delay:.1s}
 .card h3{font-size:20px;letter-spacing:-.02em;font-weight:700}
 .card .desc{flex:1;margin-top:10px;color:var(--muted);font-size:15px}
 .viz{margin-top:30px;font-family:var(--mono);font-size:12.5px}
@@ -173,6 +172,22 @@ a{color:inherit;text-decoration:none}
 .conns li::after{content:'';order:2;flex:1;min-width:12px;border-bottom:1px dotted var(--line2);transform:translateY(-3px)}
 .conns li em{order:3;font-style:normal;color:var(--text);white-space:nowrap}
 
+/* ── 일하는 방식 ── */
+.principles{list-style:none;counter-reset:p;margin-top:44px;border-top:1px solid var(--line)}
+.principles li{
+  counter-increment:p;
+  display:grid;grid-template-columns:48px 1fr;column-gap:20px;
+  padding:26px 0;border-bottom:1px solid var(--line);
+}
+.principles li::before{
+  content:counter(p,decimal-leading-zero);grid-row:1/3;
+  font-family:var(--mono);font-size:13px;color:var(--accent);padding-top:5px;
+}
+.js .principles li:nth-child(2){transition-delay:.1s}
+.js .principles li:nth-child(3){transition-delay:.2s}
+.principles h3{font-size:19px;letter-spacing:-.02em;font-weight:700}
+.principles p{margin-top:6px;color:var(--muted);font-size:15px;max-width:44em}
+
 /* ── 경력 ── */
 .timeline{
   --meta:280px;
@@ -225,6 +240,12 @@ a{color:inherit;text-decoration:none}
 .timeline.in .dur{opacity:1;transition-delay:1.6s}
 .job-desc{grid-column:2}
 .job-desc p{color:var(--muted);font-size:15px}
+.results{list-style:none;margin-top:12px;display:grid;gap:6px}
+.results li{position:relative;padding-left:16px;font-size:14.5px}
+.results li::before{
+  content:'';position:absolute;left:2px;top:.7em;
+  width:5px;height:5px;border-radius:50%;background:var(--accent);
+}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .chips li{
   padding:3px 10px;border:1px solid var(--line2);border-radius:99px;
@@ -286,9 +307,8 @@ a{color:inherit;text-decoration:none}
 }
 @media (max-width:760px){
   .hero{min-height:auto;padding-top:128px}
-  .facts{grid-template-columns:1fr;gap:14px;margin-top:56px}
-  .facts div{display:grid;grid-template-columns:76px 1fr;align-items:baseline}
-  .facts dt{margin-bottom:0}
+  .metrics{grid-template-columns:1fr;gap:18px;margin-top:56px}
+  .principles li{grid-template-columns:36px 1fr;column-gap:12px}
   .tl-axis,.job{grid-template-columns:1fr}
   .tl-axis>span{display:none}
   .tl-axis{padding:18px 20px 0}

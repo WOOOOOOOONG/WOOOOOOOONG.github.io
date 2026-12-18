@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>임세웅 · Backend Engineer</title>
-<meta name="description" content="6년차 백엔드 개발자 임세웅. 유통 ERP, 부동산 플랫폼, 호텔 운영 솔루션 백엔드 개발.">
+<meta name="description" content="운영 중인 시스템을 바꾸는 6년차 백엔드 엔지니어 임세웅. PHP 8.5 전환, PHP→Java/Spring 이관, 6억 건 테이블 교체.">
 <meta property="og:title" content="임세웅 · Backend Engineer">
-<meta property="og:description" content="6년차 백엔드 개발자. 유통 ERP, 부동산 플랫폼, 호텔 운영 솔루션 백엔드 개발.">
+<meta property="og:description" content="운영 중인 시스템을 바꾸는 6년차 백엔드 엔지니어. PHP 8.5 전환, PHP→Java/Spring 이관, 6억 건 테이블 교체.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0f11">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0f11'/%3E%3Ctext x='50%25' y='66%25' text-anchor='middle' font-family='sans-serif' font-size='34' font-weight='800' fill='%235b8cff'%3E%EC%9E%84%3C/text%3E%3C/svg%3E">
@@ -31,17 +31,17 @@
 </nav>
 
 <header class="hero" id="top">
-  <p class="hero-tag">Backend Engineer</p>
-  <h1>6년차 백엔드 개발자<br>임세웅입니다.</h1>
-  <p class="lead">유통 ERP, 부동산 플랫폼, 호텔 운영 솔루션의 백엔드를 개발해 왔습니다. 대용량 조회 성능 개선, 무중단 전환, 외부 시스템 연동을 주로 맡습니다.</p>
+  <p class="hero-tag">임세웅 · Backend Engineer · 6년차</p>
+  <h1>운영 중인 시스템을 바꾸는<br>백엔드 엔지니어</h1>
+  <p class="lead">PHP 런타임 전환, PHP에서 Java/Spring으로의 이관, 수억 건 테이블 교체를 서비스를 멈추지 않고 진행해 왔습니다. 유통 ERP, 부동산 플랫폼, 호텔 운영 시스템을 거쳤습니다.</p>
   <div class="hero-cta">
     <a class="btn primary" href="#career">경력 보기</a>
     <a class="btn" href="mailto:sterme92@gmail.com">메일 보내기</a>
   </div>
-  <dl class="facts">
-    <div><dt>경력</dt><dd>2020년 ~ 현재</dd></div>
-    <div><dt>도메인</dt><dd>유통 · 부동산 · 숙박</dd></div>
-    <div><dt>주력 기술</dt><dd>Java · Spring · PHP · MySQL · AWS</dd></div>
+  <dl class="metrics">
+    <div><dt>1,675개 파일</dt><dd>PHP 8.5 전환, 4일 만에 운영 반영</dd></div>
+    <div><dt>6억 건</dt><dd>테이블 운영 중 교체, 조회 20초 → 2초</dd></div>
+    <div><dt>500 → 50,000건</dt><dd>4개 프로젝트의 안심번호 로직 통합 후 가용 번호</dd></div>
   </dl>
 </header>
 
@@ -53,23 +53,8 @@
 
   <div class="cards">
     <article class="card reveal">
-      <h3>성능 개선</h3>
-      <p class="desc">실행 계획과 인덱스 구조를 분석해 느린 조회와 집계를 개선합니다.</p>
-      <div class="viz">
-        <div class="meter">
-          <div class="meter-top"><span>6억 건 테이블 조회</span><span class="meter-val"><span class="from">20초</span><span class="to">0.8초</span></span></div>
-          <div class="track"><i style="--to:4%"></i></div>
-        </div>
-        <div class="meter">
-          <div class="meter-top"><span>ERP 매출 집계</span><span class="meter-val"><span class="from">115초</span><span class="to">10초</span></span></div>
-          <div class="track"><i style="--to:8.7%"></i></div>
-        </div>
-      </div>
-    </article>
-
-    <article class="card reveal">
-      <h3>무중단 전환</h3>
-      <p class="desc">PHP 레거시의 Java 전환과 런타임 업그레이드를 서비스 중단 없이 진행합니다.</p>
+      <h3>런타임·프레임워크 전환</h3>
+      <p class="desc">PHP 7 → 8.5 전환과 PHP → Java/Spring 병행 이관. 새 버전을 먼저 검증하고, 문제가 생기면 재배포 없이 되돌리는 배포 구조를 함께 만듭니다.</p>
       <div class="viz">
         <div class="swap" aria-hidden="true">
           <div class="swap-lb">LB</div>
@@ -86,22 +71,75 @@
     </article>
 
     <article class="card reveal">
+      <h3>대용량 데이터 성능</h3>
+      <p class="desc">실행 계획과 데이터 분포를 보고 테이블 구조, 인덱스, 집계 방식을 바꿉니다.</p>
+      <div class="viz">
+        <div class="meter">
+          <div class="meter-top"><span>6억 건 테이블 조회</span><span class="meter-val"><span class="from">20초</span><span class="to">2초</span></span></div>
+          <div class="track"><i style="--to:10%"></i></div>
+        </div>
+        <div class="meter">
+          <div class="meter-top"><span>중개사 매물 관리 집계</span><span class="meter-val"><span class="from">20초</span><span class="to">3초</span></span></div>
+          <div class="track"><i style="--to:15%"></i></div>
+        </div>
+        <div class="meter">
+          <div class="meter-top"><span>ERP 매출 집계</span><span class="meter-val"><span class="from">115초</span><span class="to">10초</span></span></div>
+          <div class="track"><i style="--to:8.7%"></i></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
       <h3>외부 시스템 연동</h3>
-      <p class="desc">결제, 통신사, 공공데이터, 호텔 예약 채널과의 연동을 설계하고 운영합니다.</p>
+      <p class="desc">결제, 통신사, 공공데이터, 호텔 PMS처럼 직접 통제할 수 없는 시스템과의 연동을 설계하고 운영합니다.</p>
       <div class="viz">
         <ul class="conns">
-          <li><i></i><span>PG 결제</span><em>불일치 0건</em></li>
-          <li><i></i><span>통신사 안심번호</span><em>오류 −80%</em></li>
-          <li><i></i><span>공공 건축물 데이터</span><em>800만 건</em></li>
-          <li><i></i><span>호텔 예약 연동</span><em>운영 중</em></li>
+          <li><i></i><span>PG 결제</span><em>중복 결제·미지급 방지</em></li>
+          <li><i></i><span>통신사 안심번호</span><em>통신 오류 −80%</em></li>
+          <li><i></i><span>공공 건축물 데이터</span><em>800만 건 정제</em></li>
+          <li><i></i><span>호텔 PMS 연동</span><em>2026.12 운영 오픈</em></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <h3>AI 개발 환경 안전장치</h3>
+      <p class="desc">AI 에이전트가 DB와 서버에서 위험한 동작을 하지 못하게, 프롬프트가 아니라 코드와 권한으로 막습니다.</p>
+      <div class="viz">
+        <ul class="conns">
+          <li><i></i><span>DB 조회 전용 MCP</span><em>SELECT만 허용</em></li>
+          <li><i></i><span>실행 전 EXPLAIN 검사</span><em>무거운 쿼리 차단</em></li>
+          <li><i></i><span>진단 전용 SSH 계정</span><em>위험 명령 차단</em></li>
+          <li><i></i><span>적용 결과</span><em>API 약 70개 2일</em></li>
         </ul>
       </div>
     </article>
   </div>
 </section>
 
+<section class="section" id="approach">
+  <p class="eyebrow"><span>02</span>Approach</p>
+  <h2>일하는 방식</h2>
+  <p class="sub">변경은 작게 나누고, 실패하면 바로 되돌릴 수 있는 경로부터 만듭니다.</p>
+
+  <ol class="principles">
+    <li class="reveal">
+      <h3>큰 테이블에는 검증된 방식만</h3>
+      <p>6억 건 테이블 교체에 온라인 DDL 도구 대신, 1,000만 건 테이블에서 반복 검증한 트리거 동기화와 RENAME 교체를 썼습니다. 새 도구는 작은 테이블부터 검증합니다.</p>
+    </li>
+    <li class="reveal">
+      <h3>자동화와 결정을 분리</h3>
+      <p>배포 스크립트는 비활성 슬롯 배포와 헬스체크까지만 합니다. 운영 트래픽 전환은 프리뷰를 확인한 뒤 사람이 결정합니다.</p>
+    </li>
+    <li class="reveal">
+      <h3>실시간이 꼭 필요한지 먼저 확인</h3>
+      <p>중개사가 보는 매물 조회수는 PM과 10분 지연을 합의하고, 수억 건 로그의 실시간 집계를 사전 집계로 바꿨습니다.</p>
+    </li>
+  </ol>
+</section>
+
 <section class="section" id="career">
-  <p class="eyebrow"><span>02</span>Experience</p>
+  <p class="eyebrow"><span>03</span>Experience</p>
   <h2>경력</h2>
 
   <div class="timeline reveal" id="timeline">
@@ -115,6 +153,11 @@
       <div class="job-track"><div class="job-bar"><span class="dur"></span></div></div>
       <div class="job-desc">
         <p>호텔 예약 연동 서비스와 숙박·레저 운영 시스템 백엔드 개발.</p>
+        <ul class="results">
+          <li>운영 시스템 2종 PHP 8.5 전환, Blue/Green·자동 롤백 배포 도입 — 1,675개 파일 4일 만에 운영 반영</li>
+          <li>운영 Java 서비스 15개 JDK 취약점 1주 내 조치, 하드코딩 비밀값 115개 Secrets Manager 이관</li>
+          <li>신규 호텔 PMS 연동 서버 운영 오픈, DB 전용 API 약 70개 구축</li>
+        </ul>
         <ul class="chips"><li>Java · Spring</li><li>PHP</li><li>MySQL</li><li>AWS</li><li>Docker</li></ul>
       </div>
     </div>
@@ -126,7 +169,12 @@
       </div>
       <div class="job-track"><div class="job-bar"><span class="dur"></span></div></div>
       <div class="job-desc">
-        <p>누적 매물 800만 건 부동산 플랫폼의 매물·지도·결제·검색 백엔드 개발. PHP 레거시 구조 개선과 Java·Python 신규 서비스 구축.</p>
+        <p>누적 매물 800만 건 부동산 플랫폼의 매물·지도·결제·검색 백엔드 개발.</p>
+        <ul class="results">
+          <li>4개 프로젝트에 흩어진 안심번호 로직을 Java/Spring 단일 서비스로 통합 — 가용 번호 500&nbsp;→&nbsp;50,000건</li>
+          <li>PK 없는 6억 건 테이블 운영 중 교체 — 조회 20초&nbsp;→&nbsp;2초</li>
+          <li>중개사 셀프 결제 도입, 건축물 데이터 800만 건 정제 후 OpenSearch 검색 오픈</li>
+        </ul>
         <ul class="chips"><li>PHP · Laravel</li><li>Java · Spring</li><li>Python · FastAPI</li><li>OpenSearch</li><li>MySQL</li><li>Redis</li></ul>
       </div>
     </div>
@@ -138,7 +186,12 @@
       </div>
       <div class="job-track"><div class="job-bar"><span class="dur"></span></div></div>
       <div class="job-desc">
-        <p>면세점 3사, 20여 개 점포의 ERP 운영 및 기능 개발. CU 말레이시아 ERP 개발 참여.</p>
+        <p>면세점 3사, 20여 개 점포의 ERP 유지보수 및 기능 개발.</p>
+        <ul class="results">
+          <li>매출 집계 Procedure 개선 — 115초&nbsp;→&nbsp;10초, 주 1~2회 장애&nbsp;→&nbsp;0회</li>
+          <li>인천공항 Web-EDI 매출 전송 안정화 — 처리 시간 72% 단축</li>
+          <li>CU 말레이시아 Retail ERP 재고·물류 기능 개발</li>
+        </ul>
         <ul class="chips"><li>Oracle</li><li>PL/SQL</li><li>Pro*C</li><li>Java</li></ul>
       </div>
     </div>
@@ -146,7 +199,7 @@
 </section>
 
 <section class="section" id="projects">
-  <p class="eyebrow"><span>03</span>Projects</p>
+  <p class="eyebrow"><span>04</span>Projects</p>
   <h2>개인 프로젝트</h2>
   <p class="sub">기획부터 개발, 운영까지 직접 맡은 프로젝트입니다.</p>
 
@@ -175,7 +228,7 @@
 </section>
 
 <section class="section contact" id="contact">
-  <p class="eyebrow"><span>04</span>Contact</p>
+  <p class="eyebrow"><span>05</span>Contact</p>
   <h2>연락처</h2>
   <p class="sub">채용이나 협업 제안은 메일로 부탁드립니다.</p>
   <div class="mail-row">
